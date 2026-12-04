@@ -12,7 +12,7 @@ plt.rcParams["axes.linewidth"] = 1.0
 p = np.array([1, 2, 4, 8], dtype=int)
 
 # T_p - измеренное время работы программы (в секундах)
-T_p = np.array([15.5083, 9.92805, 7.92817, 10.1551], dtype=float)
+T_p = np.array([25.4796, 16.2212, 8.84942, 6.62246], dtype=float)
 
 # 1. Вычисление ускорения работы программы: S_p = T_1 / T_p
 T_1 = T_p[0]
@@ -57,6 +57,6 @@ ax2.legend(loc="upper right", fontsize=9)
 plt.tight_layout()
 
 out_dir = os.path.dirname(os.path.abspath(__file__))
-plt.savefig(("plot_item5_speedup_processors.png"), bbox_inches="tight")
+plt.savefig(("plt_speedup_processors.png"), bbox_inches="tight")
 plt.close()
-print("Saved plot_item5_speedup_processors.png")
+print("Saved plt_speedup_processors.png")

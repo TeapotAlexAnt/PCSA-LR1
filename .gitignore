@@ -4,6 +4,8 @@
 *.o
 *.out
 *.dll
+*.txt
+*.plt
 
 # Python кэш и виртуальное окружение
 __pycache__/

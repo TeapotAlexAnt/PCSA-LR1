@@ -7,7 +7,7 @@ plt.rcParams["axes.edgecolor"] = "#333333"
 plt.rcParams["axes.linewidth"] = 1.0
 
 
-inter_dir = "LR1/Prog/MKR"
+inter_dir = "..\\MKR"
 
 def load_layer(filepath, target_time=99.0):
     """Чтение координат (x, y) и температуры T для заданного момента времени t."""
@@ -60,8 +60,8 @@ t4, T_imp5  = load_point_history(os.path.join(inter_dir, "edumma_lab_2025_rk6_64
 fig, ax = plt.subplots(figsize=(8.5, 4.2), dpi=200)
 ax.plot(t1, T_exp10, "-", color="#1f77b4", linewidth=2.0, label="Явный метод (h = 10 мм), t(40°C) = 14 с")
 ax.plot(t2, T_imp10, "--", color="#d95f02", linewidth=2.0, label="Неявный метод (h = 10 мм), t(40°C) = 15 с")
-ax.plot(t3, T_exp5, "-", color="#2ca02c", linewidth=1.8, label="Явный метод (h = 5 мм), t(40°C) = 14 с")
-ax.plot(t4, T_imp5, ":", color="#9467bd", linewidth=2.2, label="Неявный метод (h = 5 мм), t(40°C) = 14 с")
+ax.plot(t3, T_exp5, "-", color="#2ca02c", linewidth=1.8, label="Явный метод (h = 1.5 мм), t(40°C) = 14 с")
+ax.plot(t4, T_imp5, ":", color="#9467bd", linewidth=2.2, label="Неявный метод (h = 1.5 мм), t(40°C) = 14 с")
 ax.axhline(40.0, color="#444444", linestyle="-.", linewidth=1.2, label="Целевая температура T = 40 °C")
 ax.axvline(14.0, color="#888888", linestyle=":", linewidth=1.2)
 
@@ -72,6 +72,6 @@ ax.grid(True, linestyle="--", alpha=0.5)
 ax.legend(loc="lower right", fontsize=9)
 
 plt.tight_layout()
-plt.savefig(os.path.join(inter_dir, "plot_item7_point_history.png"), bbox_inches="tight")
+plt.savefig("plt_dinamics.png", bbox_inches="tight")
 plt.close()
-print("Saved plot_item7_heatmaps.png and plot_item7_point_history.png")
+print("Saved plt_dinamics.png")
